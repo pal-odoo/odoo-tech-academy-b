@@ -1,7 +1,9 @@
-<xml>
-	<record id="estate_property_action" model="ir.actions.act_window">
-		<field name="name">Show estate property</field>
-		<field name="res_model">estate_property</field>
+<?xml version="1.0" encoding="utf-8">
+<odoo>
+	<record id="property_model_action" model="ir.actions.act_window">
+		<field name="name">Property</field>
+		<field name="res_model">estate.property</field>
 		<field name="view_mode">list,form</field>
 	</record>
+</odoo>
 </xml>

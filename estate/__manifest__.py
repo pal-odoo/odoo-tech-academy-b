@@ -1,6 +1,6 @@
 {
     "name": "Estate",
-    "version": "20.0.1.3",
+    "version": "20.0.1.4",
     "description": """
         Module to deal with estate sales.
     """,
@@ -10,7 +10,7 @@
     "data": [
         'security/ir.access.csv',
         'view/estate_property_views.xml',
-        'view/estate_menu.xml',
+        'view/estate_menus.xml',
     ],
     "demo": [
         # declare demo files here
