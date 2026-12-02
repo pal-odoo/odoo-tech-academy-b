@@ -2,7 +2,7 @@ from odoo import fields, models
 
 class EstateProperty(models.Model):
     _name = "estate_property"
-    _description = "Estate property"
+    _description = "Estate property definition de la table property"
 
 
     name                = fields.Char(required=True)
